@@ -1,0 +1,23 @@
+{
+  "curtain": {
+    "visibility": "visible",
+    "transform": "matrix(1, 0, 0, 1, -98.3894, 0)"
+  },
+  "route": {
+    "url": "http://portfolio.test/projects/notes-to-mind-map/",
+    "heading": "Notes to Mind Map",
+    "curtain": "hidden"
+  },
+  "back": {
+    "url": "http://portfolio.test/#work",
+    "heading": "NaveenkumarP.",
+    "curtain": "hidden"
+  },
+  "fallback": {
+    "renderer": "poster",
+    "fluid": "off",
+    "canvas": 0,
+    "webgl": []
+  },
+  "errors": []
+}

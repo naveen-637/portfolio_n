@@ -1,0 +1,433 @@
+{
+  "mode": "baseline",
+  "deviceScale": 0.8,
+  "viewports": [
+    {
+      "physical": [
+        1280,
+        720
+      ],
+      "width": 1600,
+      "height": 900,
+      "scrollWidth": 1600,
+      "docHeight": 11382,
+      "hero": {
+        "w": 1600,
+        "h": 828,
+        "font": 16
+      },
+      "heading": {
+        "w": 1063,
+        "h": 126,
+        "font": 161.6
+      },
+      "nav": {
+        "w": 1600,
+        "h": 72,
+        "font": 16
+      },
+      "about": {
+        "w": 1600,
+        "h": 1154,
+        "font": 16
+      },
+      "aboutHeading": {
+        "w": 806,
+        "h": 383,
+        "font": 161.6
+      },
+      "project": {
+        "w": 1600,
+        "h": 830,
+        "font": 16
+      },
+      "projectImage": {
+        "w": 877,
+        "h": 702,
+        "font": 16
+      },
+      "contact": {
+        "w": 1600,
+        "h": 912,
+        "font": 16
+      },
+      "footer": {
+        "w": 1600,
+        "h": 125,
+        "font": 13
+      },
+      "sections": [
+        {
+          "id": "home",
+          "height": 828
+        },
+        {
+          "id": "about",
+          "height": 1154
+        },
+        {
+          "id": "work",
+          "height": 3104
+        },
+        {
+          "id": "skills",
+          "height": 1271
+        },
+        {
+          "id": "journey",
+          "height": 1446
+        },
+        {
+          "id": "archive",
+          "height": 2470
+        },
+        {
+          "id": "contact",
+          "height": 912
+        }
+      ]
+    },
+    {
+      "physical": [
+        1366,
+        768
+      ],
+      "width": 1708,
+      "height": 960,
+      "scrollWidth": 1708,
+      "docHeight": 11691,
+      "hero": {
+        "w": 1708,
+        "h": 888,
+        "font": 16
+      },
+      "heading": {
+        "w": 1137,
+        "h": 135,
+        "font": 172.508
+      },
+      "nav": {
+        "w": 1708,
+        "h": 72,
+        "font": 16
+      },
+      "about": {
+        "w": 1708,
+        "h": 1174,
+        "font": 16
+      },
+      "aboutHeading": {
+        "w": 861,
+        "h": 403,
+        "font": 170
+      },
+      "project": {
+        "w": 1708,
+        "h": 888,
+        "font": 16
+      },
+      "projectImage": {
+        "w": 936,
+        "h": 749,
+        "font": 16
+      },
+      "contact": {
+        "w": 1708,
+        "h": 912,
+        "font": 16
+      },
+      "footer": {
+        "w": 1708,
+        "h": 125,
+        "font": 13
+      },
+      "sections": [
+        {
+          "id": "home",
+          "height": 888
+        },
+        {
+          "id": "about",
+          "height": 1174
+        },
+        {
+          "id": "work",
+          "height": 3307
+        },
+        {
+          "id": "skills",
+          "height": 1283
+        },
+        {
+          "id": "journey",
+          "height": 1404
+        },
+        {
+          "id": "archive",
+          "height": 2526
+        },
+        {
+          "id": "contact",
+          "height": 912
+        }
+      ]
+    },
+    {
+      "physical": [
+        1440,
+        900
+      ],
+      "width": 1800,
+      "height": 1125,
+      "scrollWidth": 1800,
+      "docHeight": 12399,
+      "hero": {
+        "w": 1800,
+        "h": 1053,
+        "font": 16
+      },
+      "heading": {
+        "w": 1199,
+        "h": 140,
+        "font": 180
+      },
+      "nav": {
+        "w": 1800,
+        "h": 72,
+        "font": 16
+      },
+      "about": {
+        "w": 1800,
+        "h": 1174,
+        "font": 16
+      },
+      "aboutHeading": {
+        "w": 907,
+        "h": 403,
+        "font": 170
+      },
+      "project": {
+        "w": 1800,
+        "h": 1053,
+        "font": 16
+      },
+      "projectImage": {
+        "w": 987,
+        "h": 789,
+        "font": 16
+      },
+      "contact": {
+        "w": 1800,
+        "h": 912,
+        "font": 16
+      },
+      "footer": {
+        "w": 1800,
+        "h": 125,
+        "font": 13
+      },
+      "sections": [
+        {
+          "id": "home",
+          "height": 1053
+        },
+        {
+          "id": "about",
+          "height": 1174
+        },
+        {
+          "id": "work",
+          "height": 3809
+        },
+        {
+          "id": "skills",
+          "height": 1283
+        },
+        {
+          "id": "journey",
+          "height": 1410
+        },
+        {
+          "id": "archive",
+          "height": 2562
+        },
+        {
+          "id": "contact",
+          "height": 912
+        }
+      ]
+    },
+    {
+      "physical": [
+        1536,
+        864
+      ],
+      "width": 1920,
+      "height": 1080,
+      "scrollWidth": 1920,
+      "docHeight": 12272,
+      "hero": {
+        "w": 1920,
+        "h": 1008,
+        "font": 16
+      },
+      "heading": {
+        "w": 1281,
+        "h": 140,
+        "font": 180
+      },
+      "nav": {
+        "w": 1920,
+        "h": 72,
+        "font": 16
+      },
+      "about": {
+        "w": 1920,
+        "h": 1174,
+        "font": 16
+      },
+      "aboutHeading": {
+        "w": 968,
+        "h": 403,
+        "font": 170
+      },
+      "project": {
+        "w": 1920,
+        "h": 1008,
+        "font": 16
+      },
+      "projectImage": {
+        "w": 1052,
+        "h": 842,
+        "font": 16
+      },
+      "contact": {
+        "w": 1920,
+        "h": 912,
+        "font": 16
+      },
+      "footer": {
+        "w": 1920,
+        "h": 125,
+        "font": 13
+      },
+      "sections": [
+        {
+          "id": "home",
+          "height": 1008
+        },
+        {
+          "id": "about",
+          "height": 1174
+        },
+        {
+          "id": "work",
+          "height": 3672
+        },
+        {
+          "id": "skills",
+          "height": 1283
+        },
+        {
+          "id": "journey",
+          "height": 1417
+        },
+        {
+          "id": "archive",
+          "height": 2610
+        },
+        {
+          "id": "contact",
+          "height": 912
+        }
+      ]
+    },
+    {
+      "physical": [
+        1920,
+        1080
+      ],
+      "width": 2400,
+      "height": 1350,
+      "scrollWidth": 2400,
+      "docHeight": 13828,
+      "hero": {
+        "w": 2400,
+        "h": 1278,
+        "font": 16
+      },
+      "heading": {
+        "w": 1629,
+        "h": 140,
+        "font": 180
+      },
+      "nav": {
+        "w": 2400,
+        "h": 72,
+        "font": 16
+      },
+      "about": {
+        "w": 2400,
+        "h": 1341,
+        "font": 16
+      },
+      "aboutHeading": {
+        "w": 1226,
+        "h": 269,
+        "font": 170
+      },
+      "project": {
+        "w": 2400,
+        "h": 1278,
+        "font": 16
+      },
+      "projectImage": {
+        "w": 1333,
+        "h": 1066,
+        "font": 16
+      },
+      "contact": {
+        "w": 2400,
+        "h": 1026,
+        "font": 16
+      },
+      "footer": {
+        "w": 2400,
+        "h": 125,
+        "font": 13
+      },
+      "sections": [
+        {
+          "id": "home",
+          "height": 1278
+        },
+        {
+          "id": "about",
+          "height": 1341
+        },
+        {
+          "id": "work",
+          "height": 4493
+        },
+        {
+          "id": "skills",
+          "height": 1283
+        },
+        {
+          "id": "journey",
+          "height": 1397
+        },
+        {
+          "id": "archive",
+          "height": 2813
+        },
+        {
+          "id": "contact",
+          "height": 1026
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "checks": {}
+}

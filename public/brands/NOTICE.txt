@@ -1,0 +1,4 @@
+GitHub and LeetCode: Simple Icons, included project dependency (see public/licenses/simple-icons.txt).
+LinkedIn: recognizable white [in] profile-link brand mark; use as a link to the member's profile per https://brand.linkedin.com/in-logo.
+SkillRack: original official logo mark cropped from https://cdn.skillrack.com/img/logo.gif?pfdrid_c=true ; shown only as a link to SkillRack.
+All trademarks remain those of their respective owners.

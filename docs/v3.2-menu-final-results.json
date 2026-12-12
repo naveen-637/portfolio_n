@@ -1,0 +1,65 @@
+{
+  "errors": [],
+  "logs": [
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+    "using deprecated parameters for the initialization function; pass a single object instead",
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+    "using deprecated parameters for the initialization function; pass a single object instead"
+  ],
+  "checks": {
+    "desktop": {
+      "width": 470,
+      "height": 522,
+      "viewport": 768,
+      "navHeight": 440,
+      "navFull": 440
+    },
+    "small": {
+      "first": {
+        "scroll": 0,
+        "client": 222,
+        "full": 358,
+        "pageY": 0
+      },
+      "wheel": {
+        "scroll": 136,
+        "client": 222,
+        "full": 358,
+        "pageY": 0
+      },
+      "home": {
+        "scroll": 0,
+        "client": 222,
+        "full": 358,
+        "pageY": 0
+      },
+      "key": {
+        "scroll": 136,
+        "client": 222,
+        "full": 358,
+        "pageY": 0
+      },
+      "closed": true,
+      "pageAfter": 250
+    },
+    "mobile": {
+      "width": 354,
+      "height": 406,
+      "viewport": 844
+    },
+    "fallback": "poster",
+    "notice": true,
+    "touch": {
+      "scroll": 115,
+      "client": 218,
+      "full": 334,
+      "pageY": 0
+    }
+  },
+  "responsive": [],
+  "routes": []
+}

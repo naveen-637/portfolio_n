@@ -1,0 +1,5 @@
+# V3 rendering
+
+The implementation uses the upstream Giats three-layer composition. The backdrop runs the original adapted Perlin noise shader. The main website is semantic HTML, with a moving SVG mask that reveals a floating Rapier physics scene and the same shader. The upper fluid layer uses the upstream GPU solver, including pointer splats, curl/vorticity, divergence, pressure iterations, gradient subtraction and velocity/dye advection, with a personalized transparent final color pass and difference blending. All source passes and attribution are in reference/. Lenis and GSAP coordinate smooth scrolling, GSAP masks and project/heading transitions. Unsupported WebGL and reduced motion use a still captured from the original V3 scene. Upstream identity and asset media are excluded.
+
+V3.2 uses a single original faceted aperture sculpture, built with beveled extrusions and integrated metallic/coral components in the existing Rapier scene. A kinematic pose retains continuous floating motion and pointer response. The established moving mask includes a stable central opening, and desktop/mobile stills are captured from the actual rendered scene.

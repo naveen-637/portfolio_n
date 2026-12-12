@@ -1,0 +1,24 @@
+{
+  "mode": "updated",
+  "deviceScale": 1,
+  "viewports": [],
+  "errors": [],
+  "checks": {
+    "tileMotion": true,
+    "hoverOpacity": "0",
+    "curtain": "visible",
+    "routeTransitionCleared": true,
+    "routes": [
+      {
+        "slug": "healthcare-platform",
+        "status": 200,
+        "title": "Healthcare Platform"
+      },
+      {
+        "slug": "exportready",
+        "status": 200,
+        "title": "ExportReady"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+import * as THREE from 'three';
+
+import useDoubleFBO from '@/reference/canvas/fluid/hooks/useDoubleFBO';
+import { useFBO } from '@react-three/drei';
+import { useIsomorphicLayoutEffect } from '@/reference/hooks/useIsomorphicLayoutEffect';
+import { useMemo } from 'react';
+import useOpts from '@/reference/canvas/fluid/hooks/useOpts';
+
+const useFBOs = () => {
+  const OPTS = useOpts();
+
+  const density = useDoubleFBO(OPTS.dyeRes, OPTS.dyeRes, {
+    type: THREE.HalfFloatType,
+    format: THREE.RGBAFormat,
+    minFilter: THREE.LinearFilter,
+    depthBuffer: false,
+  });
+
+  const velocity = useDoubleFBO(OPTS.simRes, OPTS.simRes, {
+    type: THREE.HalfFloatType,
+    format: THREE.RGFormat,
+    minFilter: THREE.LinearFilter,
+    depthBuffer: false,
+  });
+
+  const pressure = useDoubleFBO(OPTS.simRes, OPTS.simRes, {
+    type: THREE.HalfFloatType,
+    format: THREE.RedFormat,
+    minFilter: THREE.NearestFilter,
+    depthBuffer: false,
+  });
+
+  const divergence = useFBO(OPTS.simRes, OPTS.simRes, {
+    type: THREE.HalfFloatType,
+    format: THREE.RedFormat,
+    minFilter: THREE.NearestFilter,
+    depthBuffer: false,
+  });
+
+  const curl = useFBO(OPTS.simRes, OPTS.simRes, {
+    type: THREE.HalfFloatType,
+    format: THREE.RedFormat,
+    minFilter: THREE.NearestFilter,
+    depthBuffer: false,
+  });
+
+  const FBOs = useMemo(
+    () => ({
+      density,
+      velocity,
+      pressure,
+      divergence,
+      curl,
+    }),
+    [curl, density, divergence, pressure, velocity],
+  );
+
+  useIsomorphicLayoutEffect(
+    () => () => {
+      Object.values(FBOs).forEach((FBO) => FBO.dispose());
+    },
+    [FBOs],
+  );
+
+  return FBOs;
+};
+export default useFBOs;

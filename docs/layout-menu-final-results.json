@@ -1,0 +1,14 @@
+{
+  "mode": "updated",
+  "deviceScale": 1,
+  "viewports": [],
+  "errors": [],
+  "checks": {
+    "menuScroll": 114,
+    "closeVisible": true,
+    "closedAndPageScroll": {
+      "scrollY": 250,
+      "openDialogs": 0
+    }
+  }
+}
