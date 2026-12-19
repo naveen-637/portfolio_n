@@ -20,5 +20,8 @@ Edit `data/developer.ts` for coding platforms, social destinations, quick links 
 ## V7.2 portrait and compact profile dock
 - Edit `heroPortrait.src` in `data/developer.ts` to change only the hero portrait; it defaults to `profile.image` in `data/portfolio.ts`. Store your replacement in `public/media/` (a high-resolution square portrait is ideal).
 - Edit `codingProfiles` in `data/developer.ts` to change profile URLs, names or icon assets. Six profiles currently appear in the compact dock; social communication links live separately in `socialProfiles`.
-- Hero technology logos are defined in `components/HeroIdentity.tsx`. The original SignalField remains available in the playground only.
+- Hero technology logos are defined in `components/HeroIdentity.tsx`.
 - The GitHub activity feed and large developer counters were intentionally removed, so no live data is requested for them.
+
+## Project live-demo links
+In `data/portfolio.ts`, set a project's optional `demo` field to its deployed HTTPS URL. The homepage featured card, All Projects archive and case study display the link automatically. Remove the field to hide the button everywhere. To add or remove projects, edit the projects array and rebuild. Resume preview artwork is `public/media/resume-preview.webp`; regenerate it whenever the original résumé PDF changes.

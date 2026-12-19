@@ -18,7 +18,7 @@ export const profile: Profile = {
   "title": "AI & Data Science Student · Full Stack Developer",
   "location": "Tamil Nadu, India",
   "summary": "I’m studying Artificial Intelligence and Data Science at Sri Eshwar College of Engineering. My projects bring machine learning and full-stack development together, from turning study notes into visual maps to helping small businesses evaluate export markets.",
-  "email": "naveenkumar.p2024aids@sece.ac.in",
+  "email": "naveenkumar060307@gmail.com",
   "github": "https://github.com/naveen-637",
   "linkedin": "https://www.linkedin.com/in/naveenkumar-p-bb76a4333",
   "leetcode": "https://leetcode.com/u/naveen63/",

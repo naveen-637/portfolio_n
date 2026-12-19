@@ -58,9 +58,13 @@
   .case-art{height:auto;max-height:62svh;padding:10px}
   .case-copy{margin-top:30px}
 }
-/* V5: preserve complete words and prevent titles from overflowing narrow columns. */
-.case-heading{grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr)}
-.case-page h1{font-size:clamp(42px,6.5vw,108px);line-height:.98;text-wrap:balance;overflow-wrap:normal;word-break:normal}
-.case-footer strong{text-wrap:balance;overflow-wrap:normal}.case-bar{flex-wrap:wrap}
-@media(max-width:760px){.case-page h1{font-size:clamp(36px,9.5vw,76px)}}
-@media(prefers-reduced-motion:no-preference){.case-heading{animation:case-enter .65s ease both}.case-art{animation:case-enter .9s .1s ease both}@keyframes case-enter{from{opacity:.3;transform:translateY(14px)}to{opacity:1;transform:none}}}
+
+.case-heading { grid-template-columns: minmax(0, 1.4fr) minmax(0, .6fr); }
+.case-page h1 {
+  font-size: clamp(2rem, 4.8vw, 4.5rem);
+  line-height: 1.05;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.case-footer strong { text-wrap: balance; overflow-wrap: normal; }
+.case-bar { flex-wrap: wrap; }

@@ -1,0 +1,13 @@
+# Final checkpoint validation — version 30
+- TypeScript: PASS (latest source build/type check).
+- ESLint: PASS with 7 existing warnings and zero errors.
+- Production build: PASS, 13 static outputs generated.
+- Export asset/route scan: PASS, 10 index pages and 60 unique internal link or asset references; zero missing targets.
+- Résumé PDF signature: PASS. Source and preview are included.
+- Formspree build configuration: PASS, public endpoint found in production JS. Actual inbox receipt not verified.
+- Public site deployment: PASS, version 30.
+- Desktop browser: restored portrait and homepage section order verified live. Previous version 29 verified exact résumé scroll restoration and responsive browser widths 320, 390, 430, 768 and 1024.
+- Latest physical mobile device testing: NOT VERIFIED. Latest update not retested across all mobile sizes.
+- Full GPU performance and all possible interactions: NOT VERIFIED.
+- GitHub: read permission confirmed; write permission unavailable from this connection. Manual sync instructions in START_HERE.md.
+- New GitHub-connected Vercel deployment: pending owner setup and verification.

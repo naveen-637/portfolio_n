@@ -16,9 +16,3 @@ export function TechnologyConstellation(){
  {technologies.map(([icon,name],i)=><button type="button" key={name} className="constellation-node" aria-label={name} aria-pressed={selected===i} onMouseEnter={()=>setSelected(i)} onFocus={()=>setSelected(i)} onClick={()=>setSelected(i)} style={{"--node-x":(50+34.4*Math.cos(i*Math.PI/4))+"%","--node-y":(50+35.6*Math.sin(i*Math.PI/4))+"%","--node-delay":i*.23+"s"} as React.CSSProperties}><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#172c65" d={icon.path}/></svg></button>)}</div>
  <div className="constellation-caption"><strong>{technologies[selected][1]}</strong><span>{technologies[selected][2]}</span></div></div>
 }
-export function IntroLoader(){
- const [visible,setVisible]=useState(true),[loaded,setLoaded]=useState(false);
- useEffect(()=>{let alive=true;const finish=()=>{if(!alive)return;setLoaded(true);document.dispatchEvent(new Event("portfolio:ready"))};if(document.readyState==="complete")finish();else window.addEventListener("load",finish,{once:true});const timer=window.setTimeout(finish,3500);return()=>{alive=false;window.removeEventListener("load",finish);clearTimeout(timer)}},[]);
- useEffect(()=>{if(!loaded)return;const timer=setTimeout(()=>setVisible(false),matchMedia("(prefers-reduced-motion: reduce)").matches?0:450);return()=>clearTimeout(timer)},[loaded]);
- return visible?<div className={"intro-loader"+(loaded?" is-loaded":"")} aria-hidden="true"><span className="loader-logo"><BrandSymbol/><span className="loader-name">Digital Core</span></span><span className="loader-track"><i/></span><span className="micro">{loaded?"Ready":"Loading portfolio"}</span></div>:null
-}

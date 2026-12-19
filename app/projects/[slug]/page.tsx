@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
+import {QuickNavigationTrigger} from "../../../components/QuickNavigation";
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { profile, projects } from '../../../data/portfolio';
@@ -38,7 +39,7 @@ export default async function ProjectPage({ params }: RouteProps) {
     <main id="main" className="case-page min-h-screen"><CaseMotion/>
       <header className="case-bar">
         <Link href="/" className="case-identity">{profile.name}<span> / Portfolio</span></Link>
-        <Link href="/projects/">← All projects</Link>
+        <div className="page-nav-actions"><QuickNavigationTrigger/><Link href="/projects/" className="archive-back">All projects</Link><Link href="/#work" className="archive-back">Back to portfolio</Link></div>
       </header>
       <article>
         <div className="case-lead">
@@ -57,6 +58,7 @@ export default async function ProjectPage({ params }: RouteProps) {
             <section><h2>The approach</h2><p>{project.solution}</p><p>{project.method}</p></section>
             <section><h2>What it does</h2><ul>{project.features.map((item) => <li key={item}>{item}</li>)}</ul></section>
             <Architecture slug={slug}/>
+            {project.demo && <a className="archive-back" href={project.demo} target="_blank" rel="noreferrer">Live demo</a>}
             {project.repo && <a href={project.repo}>Project repository ↗</a>}
           </div>
         </div>

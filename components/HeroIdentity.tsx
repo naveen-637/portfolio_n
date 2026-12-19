@@ -45,7 +45,7 @@ export default function HeroIdentity(){
       <div className="identity-portrait-halo" aria-hidden="true"/>
       <figure className="identity-portrait">
         <div className="identity-photo">
-          <Image src={heroPortrait.src} alt={profile.name} width={281} height={248} priority unoptimized/>
+          <Image src={heroPortrait.src} alt={profile.name} width={heroPortrait.width} height={heroPortrait.height} preload unoptimized/>
         </div>
         <figcaption><span>{profile.name}</span><span>AI &amp; Data Science</span></figcaption>
       </figure>
